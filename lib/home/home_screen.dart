@@ -39,8 +39,8 @@ class _HomeScreenState extends State<HomeScreen> {
               title: const Text('Logout'),
               onTap: () {
                 // Handle logout logic here
-                logout();
                 Navigator.pop(context); // Close the drawer
+                logout();
               },
             ),
           ],
